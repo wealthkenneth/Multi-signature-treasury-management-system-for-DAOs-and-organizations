@@ -291,7 +291,6 @@
         )
     )
 )
-
 (define-private (execute-withdrawal (proposal-data (tuple (proposer principal) (proposal-type (string-ascii 20)) (recipient principal) (amount uint) (description (string-ascii 500)) (created-at uint) (executed bool) (yes-votes uint) (no-votes uint) (total-weight-voted uint))))
     (let (
         (recipient (get recipient proposal-data))
