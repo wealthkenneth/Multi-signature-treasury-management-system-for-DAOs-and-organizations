@@ -149,7 +149,6 @@
         (ok true)
     )
 )
-
 (define-public (remove-member (member principal))
     (begin
         (asserts! (is-member tx-sender) ERR-UNAUTHORIZED)
