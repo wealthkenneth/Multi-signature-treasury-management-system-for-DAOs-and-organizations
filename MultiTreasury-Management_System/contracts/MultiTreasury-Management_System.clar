@@ -238,7 +238,6 @@
         (ok proposal-id)
     )
 )
-
 (define-public (vote-on-proposal (proposal-id uint) (vote bool))
     (let (
         (voter-weight (get-member-weight tx-sender))
