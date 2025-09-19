@@ -56,7 +56,6 @@
 ;; Initialize contract with initial members
 (map-set treasury-members CONTRACT-OWNER true)
 (map-set member-weights CONTRACT-OWNER u5)
-
 ;; Read-only functions
 
 (define-read-only (get-treasury-balance (token principal))
