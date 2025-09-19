@@ -111,7 +111,6 @@
 )
 
 ;; Private functions
-
 (define-private (get-current-time)
     burn-block-height
 )
